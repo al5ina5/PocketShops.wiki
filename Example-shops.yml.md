@@ -1,4 +1,4 @@
-```
+```yaml
 food:
   name: Groovy Food Shop
   sections:
