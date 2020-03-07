@@ -1,0 +1,2 @@
+`/shop` - Opens the `default_shop` configured in the `config.yml`. This command is disabled if the `default_shop` settings is set to a shop that doesn't exist.  
+`/shop [shop-name]` Opens a specific shop.
