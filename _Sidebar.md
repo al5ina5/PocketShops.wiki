@@ -1,0 +1,2 @@
+For support, join us at [UNDERFORUMS](http://underforums.com)! [![Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://invite.gg/underforums)
+PocketShops is the self-proclaimed **best** shop plugin for PocketMine.
