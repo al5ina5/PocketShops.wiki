@@ -1,0 +1,1 @@
+`pocketshops.shop.[shop-name]` - Allows the player to use the `/shop [name]` command. As an example, giving the player `pocketshops.shop.food` will allow him to access the food shop using `/shop food`.
