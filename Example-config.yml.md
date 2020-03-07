@@ -1,4 +1,4 @@
-```
+```yaml
 ---
 lang:
   default_shop: shop
