@@ -1,1 +1,1 @@
-PocketShops was created by Sebastian Alsina to distribute to the public for free.
+PocketShops was created by Sebastian Alsina to distribute to the public for free. I hope you enjoy it!
